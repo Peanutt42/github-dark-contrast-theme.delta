@@ -15,7 +15,7 @@ After installing the syntax theme, you can add this delta "feature" snippet to y
 ```gitconfig
 [delta "github-dark-contrast"]
     #author: Peanutt42, see https://github.com/Peanutt42/github-dark-contrast-theme.nvim for neovim theme
-	#mostly copied from mantis-shrimp
+    #mostly copied from mantis-shrimp
     dark = true
     side-by-side = false
     keep-plus-minus-markers = true
