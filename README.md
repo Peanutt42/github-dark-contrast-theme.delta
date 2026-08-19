@@ -1,6 +1,14 @@
-# github-dark-contrast-theme.delta
+# GitHub Dark Contrast delta theme
 
 "github-dark-contrast" delta "feature"(/theme) that uses the `GitHub Dark Contrast.tmTheme`
+
+```bash
+delta ./example_code_a.rs ./example_code_b.rs --syntax-theme "GitHub Dark Contrast"
+```
+
+<div style="display: flex; justify-content: center;">
+	<img src="Screenshot.png" height="600px" />
+</div>
 
 ## How to install?
 
@@ -54,3 +62,20 @@ After installing the syntax theme, you can add this delta "feature" snippet to y
 ```bash
 cat ./themes.gitconfig >> ~/.config/delta/themes.gitconfig
 ```
+
+#### Then you can use the delta feature like this:
+
+```bash
+delta --features=github-dark-contrast ...
+```
+
+<br>
+
+## Also look at:
+
+- .tmTheme file for the same theme syntax highlighting for `bat`/`delta`: [github-dark-contrast-theme.tmTheme](https://github.com/Peanutt42/github-dark-contrast-theme.tmTheme)
+
+- neovim theme "GitHub Dark Contrast" which this delta feature is based on: [github-dark-contrast-theme.nvim](https://github.com/Peanutt42/github-dark-contrast-theme.nvim)
+
+- lazygit theme: [github-dark-contrast-theme.lazygit](https://github.com/Peanutt42/github-dark-contrast-theme.lazygit)
+
