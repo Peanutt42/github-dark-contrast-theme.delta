@@ -79,3 +79,4 @@ delta --features=github-dark-contrast ...
 
 - lazygit theme: [github-dark-contrast-theme.lazygit](https://github.com/Peanutt42/github-dark-contrast-theme.lazygit)
 
+- tmux theme: [github-dark-contrast-theme.tmux](https://github.com/Peanutt42/github-dark-contrast-theme.tmux)
